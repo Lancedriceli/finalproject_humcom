@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <rect width="900" height="400" fill="#F8FAFC"/>
+  <rect x="50" y="80" width="800" height="260" fill="#EAF0F6" stroke="#203A5B" stroke-width="2"/>
+  <line x1="50" y1="80" x2="850" y2="80" stroke="#254D83" stroke-width="4"/>
+  <line x1="340" y1="80" x2="520" y2="340" stroke="#C98A27" stroke-width="4" stroke-dasharray="8,5"/>
+  <circle cx="445" cy="230" r="14" fill="#C98A27"/>
+  <circle cx="445" cy="230" r="55" fill="none" stroke="#315F9B" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="445" cy="230" r="105" fill="none" stroke="#4E8F91" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="445,62 435,80 455,80" fill="#203A5B"/>
+  <text x="445" y="48" text-anchor="middle" fill="#203A5B" font-family="sans-serif" font-size="14" font-weight="bold">EPICENTER (SURFACE)</text>
+  <text x="470" y="235" fill="#203A5B" font-family="sans-serif" font-size="14" font-weight="bold">FOCUS / HYPOCENTER (RUPTURE ORIGIN)</text>
+  <text x="640" y="135" fill="#315F9B" font-family="sans-serif" font-size="13" font-weight="bold">RADIATING P &amp; S WAVEFRONTS</text>
+</svg>

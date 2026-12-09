@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+  <rect width="900" height="420" fill="#EAF0F6"/>
+  <rect x="40" y="60" width="250" height="280" fill="#315F9B" stroke="#203A5B" stroke-width="2"/>
+  <text x="165" y="195" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold">EURASIAN PLATE</text>
+  <text x="165" y="220" text-anchor="middle" fill="#FFE0A0" font-family="sans-serif" font-size="12">CONTINENTAL LITHOSPHERE</text>
+
+  <rect x="315" y="60" width="230" height="280" fill="#4E8F91" stroke="#203A5B" stroke-width="2"/>
+  <text x="430" y="195" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold">PHILIPPINE SEA PLATE</text>
+  <text x="430" y="220" text-anchor="middle" fill="#FFE0A0" font-family="sans-serif" font-size="12">SUBDUCTING MARGIN</text>
+
+  <rect x="570" y="60" width="290" height="280" fill="#254D83" stroke="#203A5B" stroke-width="2"/>
+  <text x="715" y="195" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold">PACIFIC PLATE</text>
+  <text x="715" y="220" text-anchor="middle" fill="#FFE0A0" font-family="sans-serif" font-size="12">RING OF FIRE BOUNDARY</text>
+
+  <line x1="302" y1="45" x2="302" y2="355" stroke="#C98A27" stroke-width="5" stroke-dasharray="12,6"/>
+  <line x1="557" y1="45" x2="557" y2="355" stroke="#C98A27" stroke-width="5" stroke-dasharray="12,6"/>
+  <text x="450" y="392" text-anchor="middle" fill="#203A5B" font-family="sans-serif" font-size="13" font-weight="bold">SCHEMATIC: MAJOR TECTONIC PLATE INTERACTIONS ALONG THE WESTERN PACIFIC</text>
+</svg>

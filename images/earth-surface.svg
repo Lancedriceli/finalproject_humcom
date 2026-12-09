@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#EAF0F6"/>
+  <polygon points="0,450 180,170 360,450" fill="#315F9B"/>
+  <polygon points="220,450 430,120 650,450" fill="#254D83"/>
+  <polygon points="480,450 670,190 800,450" fill="#4E8F91"/>
+  <line x1="390" y1="120" x2="425" y2="450" stroke="#E9B968" stroke-width="4" stroke-dasharray="10,6"/>
+  <rect x="36" y="32" width="250" height="32" fill="#203A5B"/>
+  <text x="50" y="53" fill="#FFE0A0" font-family="sans-serif" font-size="13" font-weight="bold">FIG 02 // CRUSTAL UPLIFT &amp; FAULTING</text>
+</svg>
